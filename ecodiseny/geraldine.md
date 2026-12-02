@@ -1,4 +1,4 @@
-Notificacions de recollida
+Notificacios de recollida
 
 Funcionalitat: L'aplicació tindrà un sistema de notificacions que permetrà avisar als ciutadans sobre informació important relacionada amb la gestió de residus a l'Hospitalet de Llobregat.
 
