@@ -1,4 +1,4 @@
-| Apartat | Contingut |
+| Nom de la pauta | Definició amb les seves paraules | 
 |---|---|
 | **1. Optimització del consum energètic** | |
 | **Definició** | Consisteix a dissenyar el programari perquè necessiti la menor quantitat d'energia possible per funcionar. Això implica evitar processos innecessaris, reduir els càlculs que fa el sistema i optimitzar el funcionament dels dispositius. |
