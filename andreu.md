@@ -1,4 +1,4 @@
-| Nom de la pauta | Definició amb les seves paraules | Exemple concret aplicat al desenvolupament web | Quin impacte té la pauta? |
+| **Nom de la pauta** | **Definició amb les seves paraules** | **Exemple concret aplicat al desenvolupament web** | **Quin impacte té la pauta?** |
 |---|---|
 | Optimització d'imatges | Consisteix a reduir la mida de les imatges sense perdre gaire qualitat, per consumir menys dades i recursos. | Que una imatge no passi de 1MB | Millorar el funcionament de la web i  consumir menys energia |
 | b | b |  |  |
