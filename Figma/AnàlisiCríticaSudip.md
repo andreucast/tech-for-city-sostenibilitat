@@ -4,13 +4,13 @@
 ## 1. Tres propuestas del prototipo que me han gustado
 
 ### 1. El diseño y los colores
-Me ha gustado el diseño porque utiliza los colores verde y amarillo, que están relacionados con la naturaleza y el medio ambiente. También me gusta el nombre de la aplicación, «L'H Neta».
+Me ha gustado el diseño porque utiliza los colores verde y amarillo, que están relacionados con la naturaleza y el medio ambiente. También me gusta el nombre de la aplicación, L'H Neta.
 
 ### 2. El mapa de L'Hospitalet
 Me ha gustado que aparezca un mapa de todo L'Hospitalet para indicar dónde está la incidencia. Puedo acercar el mapa con el zoom y marcar el lugar exacto del problema.
 
 ### 3. El mensaje de bienvenida
-Me ha gustado que, al entrar en la aplicación, aparezca un cuadro que explica para qué sirve y qué podemos hacer. Así los usuarios entienden mejor cómo funciona.
+Me ha gustado que, al entrar en la aplicación, aparezca un cuadro que explica de que va la app y qué podemos hacer. Así los usuarios entienden que se trata.
 
 ## 2. Una propuesta que me ha sorprendido
 
