@@ -1,0 +1,12 @@
+Dissenyar un prototip d'aplicació mòbil en català (390x844 px, estil net, modern i accessible, amb bona contrastabilitat) per gestionar incidències de residus i consultar l'estat dels contenidors a La Torrassa (L'Hospitalet de Llobregat), pensat per evitar la saturació de dades en telèfons antics.
+
+Requisit clau de disseny: l'app NO ha de carregar de primeres tots els contenidors de la ciutat. Ha d'obligar o guiar primer a triar el barri/zona i el radi de distància abans de mostrar els contenidors al mapa.
+
+Incloure aquestes pantalles i fluxos interconnectats:
+1. Pantalla de selecció de zona (entrada principal): cercador de barris amb suggeriment ràpid "La Torrassa (L'Hospitalet de Llobregat)", selectors de distància ("250 m", "500 m", "1 km") i botó principal "Carregar contenidors de la zona".
+2. Pantalla de mapa de la zona filtrada: capçalera amb el barri i el radi actius, etiqueta discreta "Mode lleuger · Dades acotades", mapa urbà de La Torrassa amb només un grup reduït de pins de contenidors (estats: correcte, ple, incidència), accés ràpid per canviar zona/radi i botó flotant "+ Avisar incidència".
+3. Pantalla d'avís — Tipus i fotografia: selecció visual del tipus d'incidència ("Contenidor ple", "Bosses abandonades", "Mobles al carrer", "Brutícia al voltant"), espai per adjuntar fotografia (càmera/galeria) amb una imatge d'exemple i camp de comentari breu.
+4. Pantalla d'avís — Ubicació i enviament: mapa amb marcador ajustable sobre el carrer, camp d'adreça a La Torrassa i botó "Enviar avís".
+5. Pantalla de confirmació i seguiment: confirmació de l'avís registrat amb número de seguiment, estat ("Registrada" / "Pendent de neteja municipal") i botó per tornar al mapa de la zona.
+
+Organitzar el disseny amb components reutilitzables (pins del mapa, targetes de tipus d'incidència, xips de distància, botons) i Auto Layout coherent.
