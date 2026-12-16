@@ -1,0 +1,39 @@
+FUNCIONALIDAD PRINCIPAL: COMUNICAR INCIDENCIAS RELACIONADAS CON LOS RESIDUOS
+La función más importante de esta aplicación es permitir que los vecinos de L'Hospitalet de Llobregat puedan comunicar fácilmente problemas relacionados con los residuos.
+
+Toda la aplicación debe estar diseñada alrededor de esta función. El botón «Comunicar una incidència» debe ser el elemento más destacado de la pantalla principal.
+
+El funcionamiento debe ser el siguiente:
+
+El usuario pulsa «Comunicar una incidència».
+Selecciona en el mapa dónde se encuentra el problema.
+Selecciona el tipo de incidencia:
+Contenidor ple.
+Bosses de brossa abandonades.
+Mobles abandonats.
+Añade una fotografía para mostrar el problema.
+Puede escribir una descripción opcional.
+Pulsa «Enviar incidència».
+La aplicación guarda la incidencia y muestra un mensaje de confirmación.
+El usuario puede consultar la incidencia que acaba de enviar.
+8. INTERACTIVIDAD OBLIGATORIA
+Quiero que esta función principal funcione realmente mediante código.
+
+El botón «Comunicar una incidència» debe abrir el formulario.
+Se debe poder seleccionar una ubicación.
+Se debe poder elegir el tipo de incidencia.
+Se debe poder subir una fotografía desde el dispositivo y visualizarla.
+Se debe poder escribir una descripción.
+El botón de envío debe comprobar los campos obligatorios y guardar la incidencia.
+La incidencia enviada debe aparecer en «Les meves incidències».
+Todos los botones de navegación deben funcionar.
+Utiliza LocalStorage para guardar los avisos de prueba y mantenerlos al actualizar la página.
+
+No quiero botones decorativos ni pantallas estáticas. Quiero una aplicación web interactiva que permita completar todo el proceso de comunicar una incidencia.
+
+Las demás secciones, como el mapa y mis incidencias, deben servir para complementar la función principal, no para quitarle protagonismo.
+
+La aplicación es una propuesta académica, sin conexión real con el Ayuntamiento.
+
+
+
