@@ -1,0 +1,3 @@
+Identificar i descriure 3 propostes que us hagin agradat (alineades amb IDEA)
+- Ha afegit una notificació per avisar que la incidència/l'avis ja ha estat registrat
+- 
