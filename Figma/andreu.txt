@@ -1,3 +1,7 @@
-Identificar i descriure 3 propostes que us hagin agradat (alineades amb IDEA)
-- Ha afegit una notificació per avisar que la incidència/l'avis ja ha estat registrat
-- 
+Identificar i descriure 3 propostes que us hagin agradat (alineades amb IDEA):
+- Ha afegit una notificació per avisar que la incidència/l'avis ja ha estat registrat.
+- M'agrada la tonalitat de colors que ha escollit per l'aplicació.
+- Em sembla bona idea que al mapa es puguin veure si hi ha una gestió correcte de al zona, si els contenidors estan plens i les incidències vigents.
+
+Descriure 1 cosa que us hagi sorprés:
+- M'ha sorprés que 
